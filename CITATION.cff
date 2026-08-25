@@ -6,6 +6,11 @@ authors:
   - family-names: "Liu"
     given-names: "Alex"
 version: 0.1.0
+date-released: 2026-08-25
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.22103147"
+    description: "Version 0.1.0 archival release"
 repository-code: "https://github.com/alexliu1420/glucose-insulin-input-model-selection"
 url: "https://github.com/alexliu1420/glucose-insulin-input-model-selection"
 license: MIT

@@ -1,5 +1,7 @@
 # Glucose–insulin input-model selection
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22103146.svg)](https://doi.org/10.5281/zenodo.22103146)
+
 Reproducible code, synthetic results, and manuscript examining whether a calibrated insulin-input
 adequacy diagnostic can safely choose an estimator in the Bergman glucose minimal model.
 
@@ -148,10 +150,17 @@ licensed under Creative Commons Attribution 4.0 International (CC BY 4.0). See [
 ## Citation and archival release
 
 Machine-readable citation metadata are provided in [`CITATION.cff`](CITATION.cff), and Zenodo
-deposit metadata are provided in [`.zenodo.json`](.zenodo.json). After the first tagged release,
-cite the version-specific Zenodo DOI when exact computational provenance matters; the Zenodo
-concept DOI can be used to cite the evolving research software record. The DOI badge and exact
-citation will be added after Zenodo mints them.
+deposit metadata are provided in [`.zenodo.json`](.zenodo.json). Version 0.1.0 is archived at the
+version-specific DOI [10.5281/zenodo.22103147](https://doi.org/10.5281/zenodo.22103147). Cite that
+record when exact computational provenance matters. The concept DOI
+[10.5281/zenodo.22103146](https://doi.org/10.5281/zenodo.22103146) represents the repository across
+all Zenodo versions.
+
+Suggested citation:
+
+> Liu, A. (2026). *A calibrated input-model diagnostic is not a task-agnostic estimator policy in
+> a nonlinear glucose-insulin inverse problem* (Version 0.1.0) [Computer software]. Zenodo.
+> https://doi.org/10.5281/zenodo.22103147
 
 ## AI-assisted tools
 
