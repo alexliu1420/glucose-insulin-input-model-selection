@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this software or its deposited results, please cite the version-specific Zenodo record."
+title: "Glucose-insulin input-model selection"
+type: software
+authors:
+  - family-names: "Liu"
+    given-names: "Alex"
+version: 0.1.0
+repository-code: "https://github.com/alexliu1420/glucose-insulin-input-model-selection"
+url: "https://github.com/alexliu1420/glucose-insulin-input-model-selection"
+license: MIT
+abstract: >-
+  Reproducible code, synthetic results, and manuscript examining whether a
+  calibrated insulin-input adequacy diagnostic can safely choose an estimator
+  in the Bergman glucose minimal model.
+keywords:
+  - glucose-insulin dynamics
+  - Bergman minimal model
+  - system identification
+  - model selection
+  - inverse problems
+  - errors in variables
+  - pretest estimation
+  - reproducible research

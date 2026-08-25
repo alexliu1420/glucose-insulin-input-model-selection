@@ -1,0 +1,7 @@
+id,comparison,family,severity,insulin_error_scale,outcome,n,mean_difference,paired_standard_deviation,bootstrap_low,bootstrap_high,raw_two_sided_p,holm_p,expected_direction,status
+P1,Selected - flexible,log_gaussian_unimodal,0.6,0.05,component_composite,96,0.01124269635528811,0.057594493269193636,0.003887432098086228,0.024056971118628468,0.0588109754840676,0.0588109754840676,greater_than_zero,Expected sign; not supported
+P2,Flexible - rigid,log_gaussian_unimodal,1.0,0.05,component_composite,96,-0.03689743181183234,0.10519859891082722,-0.06110080269499088,-0.020642039883145162,0.0008756640209282222,0.003502656083712889,less_than_zero,Supported
+P3,Flexible - rigid,delayed_two_log_gaussian,1.0,0.05,challenge_mse,96,-2.137683599355139,3.400102916636497,-2.927977245251945,-1.6168050680872363,1.7409976908953273e-08,1.0445986145371964e-07,less_than_zero,Supported
+P4,Rigid - plug-in,log_gaussian_unimodal,1.0,0.15,component_composite,96,0.040851415394419305,0.13920802437603233,0.015717720600325863,0.07074849307923409,0.004982639247298538,0.014947917741895614,greater_than_zero,Supported
+P5,Flexible - rigid,log_gaussian_unimodal,1.0,0.15,challenge_mse,96,-0.9433062447111582,4.096685702805373,-1.727558069979083,-0.11136071446917407,0.026358609024346245,0.05271721804869249,greater_than_zero,Opposite sign; not supported
+P6,Selected - rigid,delayed_two_log_gaussian,1.0,0.15,challenge_mse,96,-1.7989398885204142,4.869054817776168,-2.7990398852999716,-0.8450525659823235,0.000474791314203525,0.0023739565710176247,less_than_zero,Supported

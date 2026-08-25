@@ -1,0 +1,111 @@
+{
+  "all_checks_passed": true,
+  "checks": {
+    "all_numerical_gates": true,
+    "configuration_hash": true,
+    "constant_degrees_of_freedom": true,
+    "decisions_from_frozen_alpha": true,
+    "p_values_from_reference": true,
+    "reconstructed_common_null_identity": true,
+    "record_count": true,
+    "statistics_from_cost": true,
+    "stored_common_null_check": true,
+    "unique_complete_keys": true
+  },
+  "configuration_sha256": "6C9A5361C128CD84BBD8E401F04F29C3F6025518B749F0711FE5C79AA010864C",
+  "degrees_of_freedom": 17,
+  "downstream_cells_from_frozen_rule": {
+    "delayed_two_log_gaussian|noise=0.050": [
+      0.0,
+      0.2,
+      0.3,
+      0.4,
+      0.5,
+      0.6,
+      0.7,
+      1.0
+    ],
+    "delayed_two_log_gaussian|noise=0.150": [
+      0.0,
+      0.7,
+      0.8,
+      0.9,
+      1.0
+    ],
+    "log_gaussian_unimodal|noise=0.050": [
+      0.0,
+      0.4,
+      0.5,
+      0.6,
+      0.7,
+      0.9,
+      1.0
+    ],
+    "log_gaussian_unimodal|noise=0.150": [
+      0.0,
+      1.0
+    ]
+  },
+  "fit_summary": {
+    "all_best_fits_successful": true,
+    "all_starts_successful": true,
+    "maximum_cell_near_bound_fraction": 1.0
+  },
+  "record_count": 17600,
+  "selection_rates": {
+    "delayed_two_log_gaussian|noise=0.050": {
+      "severity=0.000": 0.0125,
+      "severity=0.100": 0.015,
+      "severity=0.200": 0.045,
+      "severity=0.300": 0.175,
+      "severity=0.400": 0.355,
+      "severity=0.500": 0.58,
+      "severity=0.600": 0.855,
+      "severity=0.700": 0.975,
+      "severity=0.800": 1.0,
+      "severity=0.900": 1.0,
+      "severity=1.000": 1.0
+    },
+    "delayed_two_log_gaussian|noise=0.150": {
+      "severity=0.000": 0.0125,
+      "severity=0.100": 0.01,
+      "severity=0.200": 0.0125,
+      "severity=0.300": 0.0125,
+      "severity=0.400": 0.0125,
+      "severity=0.500": 0.015,
+      "severity=0.600": 0.03,
+      "severity=0.700": 0.0825,
+      "severity=0.800": 0.1675,
+      "severity=0.900": 0.4125,
+      "severity=1.000": 0.7875
+    },
+    "log_gaussian_unimodal|noise=0.050": {
+      "severity=0.000": 0.0125,
+      "severity=0.100": 0.0125,
+      "severity=0.200": 0.0225,
+      "severity=0.300": 0.0425,
+      "severity=0.400": 0.0875,
+      "severity=0.500": 0.1925,
+      "severity=0.600": 0.355,
+      "severity=0.700": 0.515,
+      "severity=0.800": 0.6925,
+      "severity=0.900": 0.86,
+      "severity=1.000": 0.9475
+    },
+    "log_gaussian_unimodal|noise=0.150": {
+      "severity=0.000": 0.0125,
+      "severity=0.100": 0.0125,
+      "severity=0.200": 0.0125,
+      "severity=0.300": 0.0125,
+      "severity=0.400": 0.02,
+      "severity=0.500": 0.0225,
+      "severity=0.600": 0.0225,
+      "severity=0.700": 0.025,
+      "severity=0.800": 0.03,
+      "severity=0.900": 0.0425,
+      "severity=1.000": 0.055
+    }
+  },
+  "source_result_sha256": "BC3A1E19963E285D1DE6C046BC1CB5E8E71776F94740DCB3E93997FB4698D732",
+  "study_id": "P1-S1-HELDOUT-SHAPE-PROBE-B"
+}

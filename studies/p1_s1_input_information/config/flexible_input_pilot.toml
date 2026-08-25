@@ -1,0 +1,88 @@
+[study]
+id = "P1-S1-FLEXIBLE-INPUT-PILOT"
+scientific_status = "method-selection pilot; not confirmatory evidence"
+source_misspecification_configuration_sha256 = "BAD75DA4075B4AAA9ED4E7AAE7C45F3F9E4D3DCBC5D466D6EBF0D56CC7DD67E3"
+
+[model]
+SG = 0.028
+p2 = 0.025
+p3 = 1.3e-5
+G0 = 280.0
+Gb = 90.0
+Ib = 10.0
+
+[reference_input]
+A = 115.0
+kd = 0.035
+kr = 0.35
+
+[generators.matched_gamma]
+kind = "gamma"
+amplitude = 80.13629115747865
+t_peak = 13.547903841225793
+power = 1.0
+
+[generators.matched_biphasic]
+kind = "biphasic_gamma"
+amplitude = 80.13629120747915
+first_t_peak = 5.246231043746169
+second_delay = 8.743718406243614
+second_t_peak = 20.984924174984677
+second_amplitude_fraction = 0.7
+power = 2.0
+
+[experiment]
+replicates = 12
+seed_start = 7000
+t_end = 180.0
+glucose_dt = 4.0
+glucose_error_scale = 0.01
+insulin_error_scales = [0.05, 0.15]
+insulin_sample_times = [0.0, 2.0, 4.0, 6.0, 8.0, 10.0, 12.0, 14.0, 16.0, 20.0, 25.0, 30.0, 40.0, 50.0, 60.0, 80.0, 100.0, 120.0, 150.0, 180.0]
+
+[spline]
+degree = 3
+internal_knots = [2.0, 4.0, 6.0, 8.0, 12.0, 16.0, 25.0, 40.0, 60.0, 100.0, 140.0]
+input_lower = 1.0
+input_upper = 600.0
+penalty = "integrated_squared_derivative"
+derivative_order = 2
+lambda_log10_min = -4.0
+lambda_log10_max = 8.0
+lambda_grid_count = 49
+selection = "analytic_leave_one_out_on_insulin_only"
+
+[decision_rule]
+kind = "rigid_input_chi_square_lack_of_fit"
+alpha = 0.01
+input_parameter_count = 3
+select_flexible_when = "p_value_below_alpha"
+
+[fit]
+n_starts = 5
+multistart_seed_offset = 60000
+max_nfev = 3000
+
+[bounds.physiology]
+free = ["SG", "p2", "p3", "G0"]
+lower = [0.001, 0.001, 1.0e-6, 150.0]
+upper = [0.1, 0.1, 1.0e-3, 400.0]
+
+[bounds.insulin]
+free = ["A", "kd", "rate_gap"]
+lower = [10.0, 0.005, 0.01]
+upper = [500.0, 0.2, 1.0]
+
+[challenge]
+kind = "two_biexponential_pulses"
+second_pulse_time = 35.0
+second_pulse_amplitude_fraction = 0.55
+evaluation_dt = 2.0
+
+[pilot_gates]
+min_fit_success_fraction = 0.95
+max_exact_input_relative_l2_error = 0.05
+max_correct_input_false_flexible_fraction = 0.167
+min_biphasic_5_percent_flexible_fraction = 0.80
+min_biphasic_5_percent_challenge_rmse_reduction_fraction = 0.50
+max_selected_correct_5_percent_median_SI_relative_error = 0.05

@@ -1,0 +1,53 @@
+[study]
+id = "P1-S1-HELDOUT-POLICY-RISK-PILOT"
+scientific_status = "prospective held-out-family downstream risk pilot; not confirmatory evidence"
+source_flexible_configuration_sha256 = "B59951A43C8F73047ACD1FEDE56C252E1CD93BEB52FB6020A9239F3FCCF8F2E6"
+heldout_boundary_configuration_sha256 = "6C9A5361C128CD84BBD8E401F04F29C3F6025518B749F0711FE5C79AA010864C"
+heldout_boundary_result_sha256 = "BC3A1E19963E285D1DE6C046BC1CB5E8E71776F94740DCB3E93997FB4698D732"
+
+[experiment]
+replicates = 12
+seed_start = 16000
+reuse_random_draws_across_cells = true
+cells = [
+  { family = "log_gaussian_unimodal", severity = 0.0, insulin_error_scale = 0.05 },
+  { family = "log_gaussian_unimodal", severity = 0.4, insulin_error_scale = 0.05 },
+  { family = "log_gaussian_unimodal", severity = 0.5, insulin_error_scale = 0.05 },
+  { family = "log_gaussian_unimodal", severity = 0.6, insulin_error_scale = 0.05 },
+  { family = "log_gaussian_unimodal", severity = 0.7, insulin_error_scale = 0.05 },
+  { family = "log_gaussian_unimodal", severity = 0.9, insulin_error_scale = 0.05 },
+  { family = "log_gaussian_unimodal", severity = 1.0, insulin_error_scale = 0.05 },
+  { family = "log_gaussian_unimodal", severity = 0.0, insulin_error_scale = 0.15 },
+  { family = "log_gaussian_unimodal", severity = 1.0, insulin_error_scale = 0.15 },
+  { family = "delayed_two_log_gaussian", severity = 0.0, insulin_error_scale = 0.05 },
+  { family = "delayed_two_log_gaussian", severity = 0.2, insulin_error_scale = 0.05 },
+  { family = "delayed_two_log_gaussian", severity = 0.3, insulin_error_scale = 0.05 },
+  { family = "delayed_two_log_gaussian", severity = 0.4, insulin_error_scale = 0.05 },
+  { family = "delayed_two_log_gaussian", severity = 0.5, insulin_error_scale = 0.05 },
+  { family = "delayed_two_log_gaussian", severity = 0.6, insulin_error_scale = 0.05 },
+  { family = "delayed_two_log_gaussian", severity = 0.7, insulin_error_scale = 0.05 },
+  { family = "delayed_two_log_gaussian", severity = 1.0, insulin_error_scale = 0.05 },
+  { family = "delayed_two_log_gaussian", severity = 0.0, insulin_error_scale = 0.15 },
+  { family = "delayed_two_log_gaussian", severity = 0.7, insulin_error_scale = 0.15 },
+  { family = "delayed_two_log_gaussian", severity = 0.8, insulin_error_scale = 0.15 },
+  { family = "delayed_two_log_gaussian", severity = 0.9, insulin_error_scale = 0.15 },
+  { family = "delayed_two_log_gaussian", severity = 1.0, insulin_error_scale = 0.15 },
+]
+
+[loss]
+parameter = "squared_log_error"
+component_composite = ["SG", "p2", "p3"]
+derived = "SI"
+challenge = "mean_squared_latent_trajectory_error"
+primary_policies = ["plugin_linear", "rigid_joint", "flexible_joint", "selected_joint"]
+
+[analysis]
+confidence = 0.95
+paired_bootstrap_replicates = 10000
+paired_bootstrap_seed = 20260822
+transition_cell_weighting = "cell-specific primary; equal-cell aggregate within family descriptive only"
+multiple_testing = "effect sizes and intervals; no familywise confirmatory p-values"
+
+[numerical_gates]
+min_group_fit_success_fraction = 0.95
+max_exact_input_relative_l2_error = 0.05

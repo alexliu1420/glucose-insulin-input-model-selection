@@ -1,0 +1,28 @@
+[study]
+id = "P1-S1-SELECTOR-CALIBRATION"
+scientific_status = "fresh-seed selector operating-characteristic study"
+source_configuration_sha256 = "B59951A43C8F73047ACD1FEDE56C252E1CD93BEB52FB6020A9239F3FCCF8F2E6"
+
+[calibration]
+replicates = 2000
+seed_start = 8000
+insulin_error_scales = [0.05, 0.15]
+reuse_standard_normal_across_cells = true
+interval_confidence = 0.95
+
+[decision_rule]
+kind = "rigid_input_chi_square_lack_of_fit"
+alpha = 0.01
+input_parameter_count = 3
+select_flexible_when = "p_value_below_alpha"
+
+[fit]
+n_starts = 5
+multistart_seed_offset = 80000
+max_nfev = 3000
+
+[gates]
+min_best_fit_success_fraction = 0.999
+max_correct_family_wilson_upper = 0.02
+max_gamma_wilson_upper = 0.05
+min_biphasic_wilson_lower = 0.95

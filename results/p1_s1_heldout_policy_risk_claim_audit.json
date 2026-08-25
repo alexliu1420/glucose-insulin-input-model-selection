@@ -1,0 +1,599 @@
+{
+  "all_checks_passed": true,
+  "checks": {
+    "all_challenge_losses_finite": true,
+    "all_finite_estimates": true,
+    "cell_delayed_two_log_gaussian_severity=0.000|noise=0.050": true,
+    "cell_delayed_two_log_gaussian_severity=0.000|noise=0.150": true,
+    "cell_delayed_two_log_gaussian_severity=0.200|noise=0.050": true,
+    "cell_delayed_two_log_gaussian_severity=0.300|noise=0.050": true,
+    "cell_delayed_two_log_gaussian_severity=0.400|noise=0.050": true,
+    "cell_delayed_two_log_gaussian_severity=0.500|noise=0.050": true,
+    "cell_delayed_two_log_gaussian_severity=0.600|noise=0.050": true,
+    "cell_delayed_two_log_gaussian_severity=0.700|noise=0.050": true,
+    "cell_delayed_two_log_gaussian_severity=0.700|noise=0.150": true,
+    "cell_delayed_two_log_gaussian_severity=0.800|noise=0.150": true,
+    "cell_delayed_two_log_gaussian_severity=0.900|noise=0.150": true,
+    "cell_delayed_two_log_gaussian_severity=1.000|noise=0.050": true,
+    "cell_delayed_two_log_gaussian_severity=1.000|noise=0.150": true,
+    "cell_log_gaussian_unimodal_severity=0.000|noise=0.050": true,
+    "cell_log_gaussian_unimodal_severity=0.000|noise=0.150": true,
+    "cell_log_gaussian_unimodal_severity=0.400|noise=0.050": true,
+    "cell_log_gaussian_unimodal_severity=0.500|noise=0.050": true,
+    "cell_log_gaussian_unimodal_severity=0.600|noise=0.050": true,
+    "cell_log_gaussian_unimodal_severity=0.700|noise=0.050": true,
+    "cell_log_gaussian_unimodal_severity=0.900|noise=0.050": true,
+    "cell_log_gaussian_unimodal_severity=1.000|noise=0.050": true,
+    "cell_log_gaussian_unimodal_severity=1.000|noise=0.150": true,
+    "common_null_identity": true,
+    "configuration_hash": true,
+    "diagnostic_relationships_delayed_two_log_gaussian": true,
+    "diagnostic_relationships_log_gaussian_unimodal": true,
+    "equal_cell_aggregate_delayed_two_log_gaussian": true,
+    "equal_cell_aggregate_log_gaussian_unimodal": true,
+    "record_keys": true,
+    "selector_and_selected_copy": true,
+    "source_hash": true,
+    "stored_best_and_start_success": true
+  },
+  "configuration_sha256": "DC14B0C0DE0A4BA417C46F933688B62B5D2CDD2E7D83CB42A87CF4A7FBE58582",
+  "heldout_policy_risk_result_sha256": "FC738DD288C490B586A0FC179A58414371D2E344CBC8A3F9241311165895A6B5",
+  "reconstructed_families": {
+    "delayed_two_log_gaussian": {
+      "severity=0.000|noise=0.050": {
+        "flexible_selection_fraction": 0.0,
+        "primary_risk": {
+          "flexible_joint": {
+            "SI": 0.0011659215622795065,
+            "challenge_mse": 1.1450582527953783,
+            "component_composite": 0.006497174276941838
+          },
+          "plugin_linear": {
+            "SI": 0.0011616650932211722,
+            "challenge_mse": 1.064434039389009,
+            "component_composite": 0.007847115135235555
+          },
+          "rigid_joint": {
+            "SI": 0.0009440140621815722,
+            "challenge_mse": 0.9614422482493641,
+            "component_composite": 0.004866556297719023
+          },
+          "selected_joint": {
+            "SI": 0.0009440140621815722,
+            "challenge_mse": 0.9614422482493641,
+            "component_composite": 0.004866556297719023
+          }
+        }
+      },
+      "severity=0.000|noise=0.150": {
+        "flexible_selection_fraction": 0.0,
+        "primary_risk": {
+          "flexible_joint": {
+            "SI": 0.011577778238628123,
+            "challenge_mse": 12.689130452474275,
+            "component_composite": 0.06417413063612891
+          },
+          "plugin_linear": {
+            "SI": 0.008410039437097745,
+            "challenge_mse": 5.281539583590958,
+            "component_composite": 0.02439566192153583
+          },
+          "rigid_joint": {
+            "SI": 0.007444203366070664,
+            "challenge_mse": 5.243197705879074,
+            "component_composite": 0.01181270818675755
+          },
+          "selected_joint": {
+            "SI": 0.007444203366070664,
+            "challenge_mse": 5.243197705879074,
+            "component_composite": 0.01181270818675755
+          }
+        }
+      },
+      "severity=0.200|noise=0.050": {
+        "flexible_selection_fraction": 0.08333333333333333,
+        "primary_risk": {
+          "flexible_joint": {
+            "SI": 0.0010474883572448234,
+            "challenge_mse": 1.0331771095774347,
+            "component_composite": 0.005537769154731343
+          },
+          "plugin_linear": {
+            "SI": 0.0011218007706817867,
+            "challenge_mse": 0.9801536792264858,
+            "component_composite": 0.006589241281200899
+          },
+          "rigid_joint": {
+            "SI": 0.0009040991279716742,
+            "challenge_mse": 1.0589605756225713,
+            "component_composite": 0.005188705270198112
+          },
+          "selected_joint": {
+            "SI": 0.0009281596078799147,
+            "challenge_mse": 1.0299645617753932,
+            "component_composite": 0.0047168861324827635
+          }
+        }
+      },
+      "severity=0.300|noise=0.050": {
+        "flexible_selection_fraction": 0.08333333333333333,
+        "primary_risk": {
+          "flexible_joint": {
+            "SI": 0.0010046996572604606,
+            "challenge_mse": 0.988088305921493,
+            "component_composite": 0.005151840179221242
+          },
+          "plugin_linear": {
+            "SI": 0.0011077504732242523,
+            "challenge_mse": 0.9457080660317495,
+            "component_composite": 0.006077041292627831
+          },
+          "rigid_joint": {
+            "SI": 0.0009136167549256825,
+            "challenge_mse": 1.0541520823681712,
+            "component_composite": 0.004578602946630131
+          },
+          "selected_joint": {
+            "SI": 0.0009293803720290286,
+            "challenge_mse": 1.0263967953544866,
+            "component_composite": 0.0042578165149627124
+          }
+        }
+      },
+      "severity=0.400|noise=0.050": {
+        "flexible_selection_fraction": 0.5,
+        "primary_risk": {
+          "flexible_joint": {
+            "SI": 0.0009715363386135835,
+            "challenge_mse": 0.9498933727692024,
+            "component_composite": 0.004809693821705604
+          },
+          "plugin_linear": {
+            "SI": 0.0010972640486140836,
+            "challenge_mse": 0.9156750061664128,
+            "component_composite": 0.005628470018516455
+          },
+          "rigid_joint": {
+            "SI": 0.0009801921136681421,
+            "challenge_mse": 1.0224149613423008,
+            "component_composite": 0.003758631304489767
+          },
+          "selected_joint": {
+            "SI": 0.0007993327941472278,
+            "challenge_mse": 0.9510941082411032,
+            "component_composite": 0.004528700042920785
+          }
+        }
+      },
+      "severity=0.500|noise=0.050": {
+        "flexible_selection_fraction": 0.8333333333333334,
+        "primary_risk": {
+          "flexible_joint": {
+            "SI": 0.000941208486916968,
+            "challenge_mse": 0.9203912206540538,
+            "component_composite": 0.004479195632175198
+          },
+          "plugin_linear": {
+            "SI": 0.0010901487255697854,
+            "challenge_mse": 0.8895476012443954,
+            "component_composite": 0.0052340265231995324
+          },
+          "rigid_joint": {
+            "SI": 0.001140679102727337,
+            "challenge_mse": 0.9908679425856314,
+            "component_composite": 0.0031242883423884863
+          },
+          "selected_joint": {
+            "SI": 0.001003778011771613,
+            "challenge_mse": 0.9306843370146991,
+            "component_composite": 0.004319114674967384
+          }
+        }
+      },
+      "severity=0.600|noise=0.050": {
+        "flexible_selection_fraction": 0.8333333333333334,
+        "primary_risk": {
+          "flexible_joint": {
+            "SI": 0.0009113175412000363,
+            "challenge_mse": 0.8918801816937583,
+            "component_composite": 0.004205676988872741
+          },
+          "plugin_linear": {
+            "SI": 0.0010862050313695114,
+            "challenge_mse": 0.8668979473592597,
+            "component_composite": 0.004885630933133655
+          },
+          "rigid_joint": {
+            "SI": 0.0014373678403423542,
+            "challenge_mse": 0.9874320902528858,
+            "component_composite": 0.0028839799217034745
+          },
+          "selected_joint": {
+            "SI": 0.001023269523511316,
+            "challenge_mse": 0.9059484498042929,
+            "component_composite": 0.003947511011371855
+          }
+        }
+      },
+      "severity=0.700|noise=0.050": {
+        "flexible_selection_fraction": 1.0,
+        "primary_risk": {
+          "flexible_joint": {
+            "SI": 0.0008922081342713819,
+            "challenge_mse": 0.8731979758603758,
+            "component_composite": 0.003908417135653887
+          },
+          "plugin_linear": {
+            "SI": 0.001085268682403096,
+            "challenge_mse": 0.8473609342565923,
+            "component_composite": 0.0045765066862677225
+          },
+          "rigid_joint": {
+            "SI": 0.0018242803961503369,
+            "challenge_mse": 1.042185007610665,
+            "component_composite": 0.0026346807493349933
+          },
+          "selected_joint": {
+            "SI": 0.0008922081342713819,
+            "challenge_mse": 0.8731979758603758,
+            "component_composite": 0.003908417135653887
+          }
+        }
+      },
+      "severity=0.700|noise=0.150": {
+        "flexible_selection_fraction": 0.0,
+        "primary_risk": {
+          "flexible_joint": {
+            "SI": 0.006586504653707259,
+            "challenge_mse": 5.721798813131681,
+            "component_composite": 0.011520479132970904
+          },
+          "plugin_linear": {
+            "SI": 0.008018472688357632,
+            "challenge_mse": 4.85782090775836,
+            "component_composite": 0.01779529620600286
+          },
+          "rigid_joint": {
+            "SI": 0.007798509569178346,
+            "challenge_mse": 5.895413870111295,
+            "component_composite": 0.006224540753624851
+          },
+          "selected_joint": {
+            "SI": 0.007798509569178346,
+            "challenge_mse": 5.895413870111295,
+            "component_composite": 0.006224540753624851
+          }
+        }
+      },
+      "severity=0.800|noise=0.150": {
+        "flexible_selection_fraction": 0.08333333333333333,
+        "primary_risk": {
+          "flexible_joint": {
+            "SI": 0.006335187643709766,
+            "challenge_mse": 5.687172950118275,
+            "component_composite": 0.011007199021884446
+          },
+          "plugin_linear": {
+            "SI": 0.007988188782002102,
+            "challenge_mse": 4.812097277782205,
+            "component_composite": 0.016858516561456337
+          },
+          "rigid_joint": {
+            "SI": 0.007795703390193883,
+            "challenge_mse": 6.813735076181967,
+            "component_composite": 0.007129276026823443
+          },
+          "selected_joint": {
+            "SI": 0.00668534499236767,
+            "challenge_mse": 5.92861387722093,
+            "component_composite": 0.007285912552149926
+          }
+        }
+      },
+      "severity=0.900|noise=0.150": {
+        "flexible_selection_fraction": 0.6666666666666666,
+        "primary_risk": {
+          "flexible_joint": {
+            "SI": 0.006234424989084354,
+            "challenge_mse": 5.689949294339264,
+            "component_composite": 0.010436570933788046
+          },
+          "plugin_linear": {
+            "SI": 0.007965401380300007,
+            "challenge_mse": 4.771672433591713,
+            "component_composite": 0.01596651523712019
+          },
+          "rigid_joint": {
+            "SI": 0.007999110609908239,
+            "challenge_mse": 8.32049598678235,
+            "component_composite": 0.010151304897390091
+          },
+          "selected_joint": {
+            "SI": 0.00697407195870265,
+            "challenge_mse": 5.8474579490903515,
+            "component_composite": 0.008138538346262674
+          }
+        }
+      },
+      "severity=1.000|noise=0.050": {
+        "flexible_selection_fraction": 1.0,
+        "primary_risk": {
+          "flexible_joint": {
+            "SI": 0.0008550434058666728,
+            "challenge_mse": 0.8433442959713466,
+            "component_composite": 0.00319170481664193
+          },
+          "plugin_linear": {
+            "SI": 0.0010992506280001141,
+            "challenge_mse": 0.8046379282062311,
+            "component_composite": 0.003833775467194312
+          },
+          "rigid_joint": {
+            "SI": 0.001964795271442767,
+            "challenge_mse": 3.781011674060759,
+            "component_composite": 0.011359238625901014
+          },
+          "selected_joint": {
+            "SI": 0.0008550434058666728,
+            "challenge_mse": 0.8433442959713466,
+            "component_composite": 0.00319170481664193
+          }
+        }
+      },
+      "severity=1.000|noise=0.150": {
+        "flexible_selection_fraction": 0.8333333333333334,
+        "primary_risk": {
+          "flexible_joint": {
+            "SI": 0.006128186639695904,
+            "challenge_mse": 5.469591933189437,
+            "component_composite": 0.009443204562571791
+          },
+          "plugin_linear": {
+            "SI": 0.007950922647386597,
+            "challenge_mse": 4.736640711250779,
+            "component_composite": 0.015127890936722836
+          },
+          "rigid_joint": {
+            "SI": 0.008136066755386116,
+            "challenge_mse": 10.931058915720838,
+            "component_composite": 0.018293616930698416
+          },
+          "selected_joint": {
+            "SI": 0.006842115938580168,
+            "challenge_mse": 5.895993776900814,
+            "component_composite": 0.008367471315658797
+          }
+        }
+      }
+    },
+    "log_gaussian_unimodal": {
+      "severity=0.000|noise=0.050": {
+        "flexible_selection_fraction": 0.0,
+        "primary_risk": {
+          "flexible_joint": {
+            "SI": 0.0011659215622795065,
+            "challenge_mse": 1.1450582527953783,
+            "component_composite": 0.006497174276941838
+          },
+          "plugin_linear": {
+            "SI": 0.0011616650932211722,
+            "challenge_mse": 1.064434039389009,
+            "component_composite": 0.007847115135235555
+          },
+          "rigid_joint": {
+            "SI": 0.0009440140621815722,
+            "challenge_mse": 0.9614422482493641,
+            "component_composite": 0.004866556297719023
+          },
+          "selected_joint": {
+            "SI": 0.0009440140621815722,
+            "challenge_mse": 0.9614422482493641,
+            "component_composite": 0.004866556297719023
+          }
+        }
+      },
+      "severity=0.000|noise=0.150": {
+        "flexible_selection_fraction": 0.0,
+        "primary_risk": {
+          "flexible_joint": {
+            "SI": 0.011577778238628123,
+            "challenge_mse": 12.689130452474275,
+            "component_composite": 0.06417413063612891
+          },
+          "plugin_linear": {
+            "SI": 0.008410039437097745,
+            "challenge_mse": 5.281539583590958,
+            "component_composite": 0.02439566192153583
+          },
+          "rigid_joint": {
+            "SI": 0.007444203366070664,
+            "challenge_mse": 5.243197705879074,
+            "component_composite": 0.01181270818675755
+          },
+          "selected_joint": {
+            "SI": 0.007444203366070664,
+            "challenge_mse": 5.243197705879074,
+            "component_composite": 0.01181270818675755
+          }
+        }
+      },
+      "severity=0.400|noise=0.050": {
+        "flexible_selection_fraction": 0.0,
+        "primary_risk": {
+          "flexible_joint": {
+            "SI": 0.0011585939631660856,
+            "challenge_mse": 1.161388257839618,
+            "component_composite": 0.0075917793012093586
+          },
+          "plugin_linear": {
+            "SI": 0.0012465369295195068,
+            "challenge_mse": 1.116401282227686,
+            "component_composite": 0.009271402489931174
+          },
+          "rigid_joint": {
+            "SI": 0.0014895601152923616,
+            "challenge_mse": 0.930039566470743,
+            "component_composite": 0.005682713921507536
+          },
+          "selected_joint": {
+            "SI": 0.0014895601152923616,
+            "challenge_mse": 0.930039566470743,
+            "component_composite": 0.005682713921507536
+          }
+        }
+      },
+      "severity=0.500|noise=0.050": {
+        "flexible_selection_fraction": 0.25,
+        "primary_risk": {
+          "flexible_joint": {
+            "SI": 0.0011572118242576584,
+            "challenge_mse": 1.1621972974339885,
+            "component_composite": 0.007845624213040216
+          },
+          "plugin_linear": {
+            "SI": 0.0012670704841322002,
+            "challenge_mse": 1.1281714759422257,
+            "component_composite": 0.009576379861740179
+          },
+          "rigid_joint": {
+            "SI": 0.001760979068364233,
+            "challenge_mse": 1.0043743638102784,
+            "component_composite": 0.007536555867504587
+          },
+          "selected_joint": {
+            "SI": 0.0015988617037658887,
+            "challenge_mse": 1.2306125001614774,
+            "component_composite": 0.009646963766117332
+          }
+        }
+      },
+      "severity=0.600|noise=0.050": {
+        "flexible_selection_fraction": 0.5833333333333334,
+        "primary_risk": {
+          "flexible_joint": {
+            "SI": 0.0011610447194144353,
+            "challenge_mse": 1.168368887820655,
+            "component_composite": 0.008096662354964855
+          },
+          "plugin_linear": {
+            "SI": 0.0012869006876780715,
+            "challenge_mse": 1.1389455516272855,
+            "component_composite": 0.009849108545801896
+          },
+          "rigid_joint": {
+            "SI": 0.0020890575724135368,
+            "challenge_mse": 1.1087639221448657,
+            "component_composite": 0.00997938146341173
+          },
+          "selected_joint": {
+            "SI": 0.0017961200442082315,
+            "challenge_mse": 1.2495568111728685,
+            "component_composite": 0.012171077299291696
+          }
+        }
+      },
+      "severity=0.700|noise=0.050": {
+        "flexible_selection_fraction": 0.75,
+        "primary_risk": {
+          "flexible_joint": {
+            "SI": 0.0011504368963724733,
+            "challenge_mse": 1.1759627642513617,
+            "component_composite": 0.00832384807106931
+          },
+          "plugin_linear": {
+            "SI": 0.0013059440807998304,
+            "challenge_mse": 1.1486630971509513,
+            "component_composite": 0.010087683785483472
+          },
+          "rigid_joint": {
+            "SI": 0.002475259355201875,
+            "challenge_mse": 1.2418934495558487,
+            "component_composite": 0.012979917159467634
+          },
+          "selected_joint": {
+            "SI": 0.0017617478044535254,
+            "challenge_mse": 1.282772360651636,
+            "component_composite": 0.012381830909312155
+          }
+        }
+      },
+      "severity=0.900|noise=0.050": {
+        "flexible_selection_fraction": 1.0,
+        "primary_risk": {
+          "flexible_joint": {
+            "SI": 0.0011622479722462134,
+            "challenge_mse": 1.1893740867874276,
+            "component_composite": 0.008768866894289786
+          },
+          "plugin_linear": {
+            "SI": 0.0013414087708566566,
+            "challenge_mse": 1.165339629829317,
+            "component_composite": 0.010466508379345972
+          },
+          "rigid_joint": {
+            "SI": 0.0034288157017328207,
+            "challenge_mse": 1.5898345410987564,
+            "component_composite": 0.02054875180718734
+          },
+          "selected_joint": {
+            "SI": 0.0011622479722462134,
+            "challenge_mse": 1.1893740867874276,
+            "component_composite": 0.008768866894289786
+          }
+        }
+      },
+      "severity=1.000|noise=0.050": {
+        "flexible_selection_fraction": 1.0,
+        "primary_risk": {
+          "flexible_joint": {
+            "SI": 0.0011690174179403688,
+            "challenge_mse": 1.1964572195968228,
+            "component_composite": 0.008975697546184934
+          },
+          "plugin_linear": {
+            "SI": 0.0013578631881815508,
+            "challenge_mse": 1.1725361921532194,
+            "component_composite": 0.01061038356501197
+          },
+          "rigid_joint": {
+            "SI": 0.0040002517690212016,
+            "challenge_mse": 1.802713348937579,
+            "component_composite": 0.025073562515111263
+          },
+          "selected_joint": {
+            "SI": 0.0011690174179403688,
+            "challenge_mse": 1.1964572195968228,
+            "component_composite": 0.008975697546184934
+          }
+        }
+      },
+      "severity=1.000|noise=0.150": {
+        "flexible_selection_fraction": 0.0,
+        "primary_risk": {
+          "flexible_joint": {
+            "SI": 0.011927251342205248,
+            "challenge_mse": 13.362964490810926,
+            "component_composite": 0.07788808173873292
+          },
+          "plugin_linear": {
+            "SI": 0.009002781796872156,
+            "challenge_mse": 5.504716272984786,
+            "component_composite": 0.025281480605423415
+          },
+          "rigid_joint": {
+            "SI": 0.022898376738606462,
+            "challenge_mse": 6.636418019940746,
+            "component_composite": 0.11383104698488129
+          },
+          "selected_joint": {
+            "SI": 0.022898376738606462,
+            "challenge_mse": 6.636418019940746,
+            "component_composite": 0.11383104698488129
+          }
+        }
+      }
+    }
+  },
+  "scientific_status": "independent post-result claim reconstruction",
+  "source_configuration_sha256": "B59951A43C8F73047ACD1FEDE56C252E1CD93BEB52FB6020A9239F3FCCF8F2E6"
+}

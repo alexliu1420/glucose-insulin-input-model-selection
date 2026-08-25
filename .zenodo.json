@@ -1,0 +1,25 @@
+{
+  "title": "A calibrated input-model diagnostic is not a task-agnostic estimator policy in a nonlinear glucose-insulin inverse problem",
+  "version": "0.1.0",
+  "description": "<p><strong>A calibrated upstream diagnostic need not define a reliable downstream estimator policy.</strong> This record contains the code, frozen configurations, selected synthetic results, independent claim audits, figures, tables, and manuscript for a reproducible study in the Bergman glucose minimal model.</p><p>The study compares rigid, flexible, plug-in, and diagnostic-selected estimators across two held-out insulin-input shape families and two measurement-noise levels. It separates component-parameter recovery, derived insulin sensitivity, and held-out intervention response. The input-only diagnostic is calibrated under its stated oracle-noise model, but its sensitivity and the risk of the resulting estimator policy depend on input shape, noise, and scientific target.</p><p>All data are synthetic. The repository includes a fast path that regenerates every manuscript table and figure from deposited JSON, independent audits of the reported claims, and exact commands for reconstructing the long simulations. Code and machine-readable configurations are MIT licensed; the manuscript, supplement, figures, tables, documentation, and deposited results are CC BY 4.0. The Zenodo license field records MIT because the software record accepts one primary license; see the repository LICENSE file for the complete scope.</p>",
+  "upload_type": "software",
+  "license": "mit",
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "Liu, Alex"
+    }
+  ],
+  "keywords": [
+    "glucose-insulin-dynamics",
+    "bergman-minimal-model",
+    "system-identification",
+    "model-selection",
+    "inverse-problems",
+    "identifiability",
+    "errors-in-variables",
+    "pretest-estimation",
+    "synthetic-data",
+    "reproducible-research"
+  ]
+}

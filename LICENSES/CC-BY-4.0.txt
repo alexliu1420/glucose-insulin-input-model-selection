@@ -1,0 +1,14 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+The manuscript, supplementary text, figures, tables, documentation, and deposited result data are
+licensed under the Creative Commons Attribution 4.0 International Public License.
+
+You are free to share and adapt this material for any purpose, including commercially, provided
+that you give appropriate credit, provide a link to the license, and indicate whether changes were
+made. You may not apply legal terms or technological measures that legally restrict others from
+doing anything the license permits.
+
+This notice is a readable summary and does not replace the license. The complete legal code is at:
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+SPDX-License-Identifier: CC-BY-4.0

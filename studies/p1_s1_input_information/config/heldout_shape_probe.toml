@@ -1,0 +1,57 @@
+[study]
+id = "P1-S1-HELDOUT-SHAPE-PROBE-B"
+scientific_status = "prospective held-out-family validation; input-only transition stage"
+source_configuration_sha256 = "B59951A43C8F73047ACD1FEDE56C252E1CD93BEB52FB6020A9239F3FCCF8F2E6"
+
+[probe]
+replicates = 400
+seed_start = 15000
+insulin_error_scales = [0.05, 0.15]
+severity = [0.0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0]
+reuse_standard_normal_across_all_cells = true
+interval_confidence = 0.95
+
+[generators.log_gaussian_unimodal]
+kind = "log_gaussian"
+amplitude = 80.13629113665722
+t_peak = 7.577941194403587
+log_width = 1.1
+
+[generators.delayed_two_log_gaussian]
+kind = "delayed_two_log_gaussian"
+amplitude = 80.01395247616907
+time_scale = 10.348429081059543
+first_peak = 1.0
+first_log_width = 0.8
+second_delay = 1.5
+second_peak = 1.0
+second_log_width = 0.6
+second_amplitude_fraction = 0.45
+
+[generator_audit]
+path = "above-basal convex mixture from exact bi-exponential to held-out endpoint"
+dense_dt = 0.01
+
+[decision_rule]
+kind = "rigid_input_chi_square_lack_of_fit"
+alpha = 0.01
+input_parameter_count = 3
+select_flexible_when = "p_value_below_alpha"
+
+[fit]
+n_starts = 5
+multistart_seed_offset = 150000
+max_nfev = 3000
+
+[interpretation]
+primary = "continuous statistic and selection probability by held-out family, severity, and noise"
+transition_probabilities = [0.1, 0.5, 0.9]
+downstream_cell_rule = "within each family/noise path, retain endpoint controls and observed cells bracketing 10%, 50%, and 90% selection"
+
+[numerical_gates]
+min_best_fit_success_fraction = 0.999
+max_area_relative_deviation = 2.0e-6
+max_endpoint_peak_relative_deviation = 2.0e-6
+max_path_peak_relative_deviation = 0.016
+max_spline_representation_relative_l2_error = 0.05
+

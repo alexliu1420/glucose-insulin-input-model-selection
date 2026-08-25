@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.png binary
+*.pdf binary
+results/*.json linguist-generated=true
+manuscript/figures/*.svg linguist-generated=true
+manuscript/tables/*.csv linguist-generated=true

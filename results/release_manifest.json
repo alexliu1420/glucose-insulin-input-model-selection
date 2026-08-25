@@ -1,0 +1,360 @@
+{
+  "data": "synthetic only; no clinical, personal, restricted, or identity-bearing data",
+  "files": {
+    ".gitattributes": {
+      "bytes": 181,
+      "sha256": "1F7108866674D1449F42395444706CD835593F4930C277AA3599489C2B6B383D"
+    },
+    ".github/workflows/tests.yml": {
+      "bytes": 573,
+      "sha256": "342C51C2AB6587B8F35857F3CDB71B649368E016ADFB785AF0332A091BC244CF"
+    },
+    ".gitignore": {
+      "bytes": 353,
+      "sha256": "74653598CA539874A4A3856981159558279450EAD7770560F16D988A6BF4BE6A"
+    },
+    ".zenodo.json": {
+      "bytes": 1937,
+      "sha256": "364FFDD299FCB4B53C20D084C8B7AEB2CC623D5A227EF2DFFD282AEEC115B8E2"
+    },
+    "CHANGELOG.md": {
+      "bytes": 292,
+      "sha256": "AF9B466B173D70549836088F0D3DF847076B50CCDEC27908A0250E924BCB20D6"
+    },
+    "CITATION.cff": {
+      "bytes": 851,
+      "sha256": "0CFD87E19E536BA005FE8B35781D6A2DC00F65927ECAF5BD5705344B2675162F"
+    },
+    "LICENSE": {
+      "bytes": 670,
+      "sha256": "E7C9735F76096985DEF706976544C27017ECB2393761C7816048010BF53AFD92"
+    },
+    "LICENSES/CC-BY-4.0.txt": {
+      "bytes": 758,
+      "sha256": "538C80F17780166D75355254E8A71CFE3723B7FBF4BDCD30C751AE4831A8E32B"
+    },
+    "LICENSES/MIT.txt": {
+      "bytes": 1065,
+      "sha256": "86E0ED40178F07B07E528F1FB0FDE23FEFFC6A300C2241971BFD7F3564AC53FC"
+    },
+    "README.md": {
+      "bytes": 8244,
+      "sha256": "03C19AE69607A1FC9FE523306FA7C4F0D5CD66E67E89F31CE3F8EAA02BAA938C"
+    },
+    "manuscript/figures/figure_1_diagnostic_boundary.png": {
+      "bytes": 194711,
+      "sha256": "A77BEFA8500CF1DD98ADA41797BAC637A7AFA67D2DA0082496B986E2E70AA805"
+    },
+    "manuscript/figures/figure_1_diagnostic_boundary.svg": {
+      "bytes": 69349,
+      "sha256": "02BF495F8D33D217F69A8C8840222A461CA3EBC99D0B7639F3669D36B0DBDE41"
+    },
+    "manuscript/figures/figure_2_precision_task_risk.png": {
+      "bytes": 190191,
+      "sha256": "78FCE2A93055B04EA86D479ECA82DC61ED8EC64D3DBB5C50034BD7D22DDA1936"
+    },
+    "manuscript/figures/figure_2_precision_task_risk.svg": {
+      "bytes": 126745,
+      "sha256": "FA6BB24A6DE4B1517B716625355F75C2B4A2DB2A33C1447FAF0EBBAECF5028AB"
+    },
+    "manuscript/figures/figure_3_primary_contrasts.png": {
+      "bytes": 150090,
+      "sha256": "A1440258E54B878B64AA5F90B3DB6D4DC0363D3E1643CDBC5D925208DF1D1AEB"
+    },
+    "manuscript/figures/figure_3_primary_contrasts.svg": {
+      "bytes": 74528,
+      "sha256": "7E8BBC0DE6258AB598C08B6EF80F7289D7EB0716F8B51F0256A561C16F436FBE"
+    },
+    "manuscript/manuscript.md": {
+      "bytes": 33345,
+      "sha256": "59DBC370A2BCC8EBEF0EE174B53173A599B8F6A3A71A00720AFAA49470F4C295"
+    },
+    "manuscript/manuscript.pdf": {
+      "bytes": 631104,
+      "sha256": "59F3F3BC5B46F65111122415CAAF428C2585329579E4B690395C0EDBEA91B2C7"
+    },
+    "manuscript/manuscript.tex": {
+      "bytes": 41840,
+      "sha256": "65C233B932A255C0ED23F0DBADE95C3B85F3302B0BF65D6AACAB2C5DA91CB20D"
+    },
+    "manuscript/supplement.md": {
+      "bytes": 4097,
+      "sha256": "D34C3FA48C3E031B7437D7BE4E89CE43D0D16B3ACAB3D568397FEBE01BF86C34"
+    },
+    "manuscript/supplement.pdf": {
+      "bytes": 29741,
+      "sha256": "A520D4017F92C806E193419C21A5521469C6A0C029AEE5B236DB095828E61B5D"
+    },
+    "manuscript/supplement.tex": {
+      "bytes": 6193,
+      "sha256": "4AF7DB010F87E9C4B51272868EE576A300C6987830BB939D8717616927C760AA"
+    },
+    "manuscript/tables/table_1_precision_risks.csv": {
+      "bytes": 7071,
+      "sha256": "8B0EEAC1F6C69FD6F1BDFE2E338358240FEAED067552E70CDFC950F66847B235"
+    },
+    "manuscript/tables/table_1_precision_risks.md": {
+      "bytes": 3603,
+      "sha256": "742EAE636633DB548CB66CDF804887F5F827A8F10FF325AA67E9B9BEF086416C"
+    },
+    "manuscript/tables/table_2_primary_contrasts.csv": {
+      "bytes": 1552,
+      "sha256": "B3A2EC167CE1F91376BC8AB5B8A97C5A9215F71F32F488E12B99900B0EF3F13A"
+    },
+    "manuscript/tables/table_2_primary_contrasts.md": {
+      "bytes": 1255,
+      "sha256": "7D4BA8AEC0A15DA5D3BD91AD6BA43EEB67DB9ED6278D5EEE9869732DA80105FA"
+    },
+    "manuscript/tables/table_s1_median_risks.csv": {
+      "bytes": 3557,
+      "sha256": "F7FA1503A5CC62326F64409F1731D30354919B4E74B4337C6103F958BB95A045"
+    },
+    "manuscript/tables/table_s1_median_risks.md": {
+      "bytes": 2126,
+      "sha256": "FC343E0A7AFAFF943DE8E936634121EED87A6AB2E67188AAF46D2546FD296AB3"
+    },
+    "pyproject.toml": {
+      "bytes": 967,
+      "sha256": "2E8662FB4A524294BCD08C01BE6033C719B92289DE1445237CD7C8CAB13D65C0"
+    },
+    "requirements-lock.txt": {
+      "bytes": 529,
+      "sha256": "D1A781A95663DFF3F14C9F7B6E1B0C793AC5A0E73A77A15C5CE5C6D87FA597DE"
+    },
+    "results/p1_s1_heldout_policy_risk_claim_audit.json": {
+      "bytes": 22511,
+      "sha256": "423C672EDCA844FA0724F8C67066F3768941C7EB92D6E27A0350691FEC143A64"
+    },
+    "results/p1_s1_heldout_policy_risk_pilot.json": {
+      "bytes": 1916805,
+      "sha256": "FC738DD288C490B586A0FC179A58414371D2E344CBC8A3F9241311165895A6B5"
+    },
+    "results/p1_s1_heldout_precision.json": {
+      "bytes": 5652579,
+      "sha256": "511339E0EEAD910B1BB01CE2D9D925E03C581D0EEF0EC877A1523018E076863E"
+    },
+    "results/p1_s1_heldout_precision_claim_audit.json": {
+      "bytes": 9898,
+      "sha256": "6C0CA34D2B57D92BBE84A39FAC347DD219A32E752847B409F1F8F6EF900AD49F"
+    },
+    "results/p1_s1_heldout_precision_design.json": {
+      "bytes": 10024,
+      "sha256": "A0A0E2E0247B8EB73555F2EF2978E817FAB1AA3C24710F151B8DE0F16A4EE4F1"
+    },
+    "results/p1_s1_heldout_precision_primary.json": {
+      "bytes": 7568,
+      "sha256": "B3CD574FD7435C356BD367F6B8A11DD03FB408AD3F438ECF7729E8A8DE4FF0C2"
+    },
+    "results/p1_s1_heldout_precision_primary_audit.json": {
+      "bytes": 5907,
+      "sha256": "88CBB35003D33CD60FB215972C842E10BD6953D534C4A55C2952014FFA784BC4"
+    },
+    "results/p1_s1_heldout_shape_claim_audit.json": {
+      "bytes": 3046,
+      "sha256": "CF02A9F8768E0F6FC5B920CA60B198E3DBA5F967392620F85279975F1E61FC8C"
+    },
+    "results/p1_s1_heldout_shape_probe.json": {
+      "bytes": 10741976,
+      "sha256": "BC3A1E19963E285D1DE6C046BC1CB5E8E71776F94740DCB3E93997FB4698D732"
+    },
+    "results/p1_s1_manuscript_secondary_audit.json": {
+      "bytes": 4454,
+      "sha256": "A5E026CB810DC8AFD927E8F9066392A2C7F8A1F39448F0DC50AC1D2F08A99F0D"
+    },
+    "results/p1_s1_selector_calibration.json": {
+      "bytes": 12799208,
+      "sha256": "5DA6B8A0193A5C8624ACDD624A5CAFB9C22A07D281EF021469F0184AD32C8453"
+    },
+    "results/p1_s1_selector_claim_audit.json": {
+      "bytes": 5927,
+      "sha256": "F32650970FA723EE10899A03200797FE0C6ED53AC58384F8C2F6A19E69789C62"
+    },
+    "src/glucose_id/__init__.py": {
+      "bytes": 2604,
+      "sha256": "9137A778A151741203FAB6BBB11EC1ED5AD9121FE21152C0C5AB73CF76F5D0FB"
+    },
+    "src/glucose_id/estimation.py": {
+      "bytes": 9171,
+      "sha256": "B07361336576FBEDC3CE143084AFFAE0B15B8F8C224490DD0C78317FAA834699"
+    },
+    "src/glucose_id/flexible_input.py": {
+      "bytes": 21448,
+      "sha256": "E44FD39EB43E5E6AC885F1F7300291E5775DF6C5B838983DA05B00CF01B3B63E"
+    },
+    "src/glucose_id/identifiability.py": {
+      "bytes": 3184,
+      "sha256": "1605192710C74AC42A237148415B7184FC8A773FB19EEBFCD243628853002B0C"
+    },
+    "src/glucose_id/input_estimation.py": {
+      "bytes": 12622,
+      "sha256": "5986CDBC2B530549A1614991698E29202355D85AF71FB560D60C74AC976924ED"
+    },
+    "src/glucose_id/model.py": {
+      "bytes": 6508,
+      "sha256": "6CA102303A8552F4AE756AC5C9EC0F42E98DAB587BBF005D993A3280FAC2AC65"
+    },
+    "src/glucose_id/selector.py": {
+      "bytes": 2703,
+      "sha256": "520722A28333449DB1382E5DF32897167541FADC6DD74A680B5F430C33CB639F"
+    },
+    "src/glucose_id/structural.py": {
+      "bytes": 4558,
+      "sha256": "409B5E6B4C58CE35C1D8B5AC2793DC28C8D59EF9959FAB86B228AD82F9B167B2"
+    },
+    "src/glucose_id/synthetic.py": {
+      "bytes": 17627,
+      "sha256": "EE7B329E2D16853313026C1F631A499DB530082EADF916B2D4F44C8A0F37B14A"
+    },
+    "src/glucose_id/uncertainty.py": {
+      "bytes": 6287,
+      "sha256": "D22C3893E8518C065EF085C42E214BCA7999DF604ECFE9C096CDE4EBE3E7C93B"
+    },
+    "studies/p1_s1_input_information/build_release_manifest.py": {
+      "bytes": 6765,
+      "sha256": "3C47019EDC00F898F3BC7A1F282C7D270DBB2C7EDCFC66D2B3795BBEAD111C59"
+    },
+    "studies/p1_s1_input_information/combine_heldout_policy_risk_shards.py": {
+      "bytes": 7274,
+      "sha256": "2AEF7FE4ECABCCC1C70304AEC67FE2798E0D7BC29ED37F23648C4C1DECF948E0"
+    },
+    "studies/p1_s1_input_information/config/flexible_input_pilot.toml": {
+      "bytes": 2191,
+      "sha256": "B59951A43C8F73047ACD1FEDE56C252E1CD93BEB52FB6020A9239F3FCCF8F2E6"
+    },
+    "studies/p1_s1_input_information/config/heldout_policy_risk_pilot.toml": {
+      "bytes": 3068,
+      "sha256": "DC14B0C0DE0A4BA417C46F933688B62B5D2CDD2E7D83CB42A87CF4A7FBE58582"
+    },
+    "studies/p1_s1_input_information/config/heldout_precision.toml": {
+      "bytes": 2236,
+      "sha256": "9170F33720D5EF6795E4C9C174F2FA1082DCC9828BFEA49288C92DDB4156FD15"
+    },
+    "studies/p1_s1_input_information/config/heldout_precision_analysis.toml": {
+      "bytes": 1769,
+      "sha256": "B0EB8A18C1DE5AB7479069FF960C468D67C466F8ACBD8F4577527B5B09AE787E"
+    },
+    "studies/p1_s1_input_information/config/heldout_shape_probe.toml": {
+      "bytes": 1712,
+      "sha256": "6C9A5361C128CD84BBD8E401F04F29C3F6025518B749F0711FE5C79AA010864C"
+    },
+    "studies/p1_s1_input_information/config/selector_calibration.toml": {
+      "bytes": 729,
+      "sha256": "336DB371D66B5F29ECFC205349629BC565C3E15121FC46E4602FC4992A06A85F"
+    },
+    "studies/p1_s1_input_information/flexible_input_pilot.py": {
+      "bytes": 33507,
+      "sha256": "D63F7A2EE12B128369239D9207F2684CC8BA0DBD9A86882220492B5B7D1A44A4"
+    },
+    "studies/p1_s1_input_information/generate_manuscript_figures.py": {
+      "bytes": 11059,
+      "sha256": "FBCAE5D8EFEEDE4F6312B37246E74178755874F8E64771C7A71336421B86F472"
+    },
+    "studies/p1_s1_input_information/generate_manuscript_tables.py": {
+      "bytes": 18181,
+      "sha256": "64816EA997395FBB20A1E7E28A68504AD9E0C869A2EBB0ECBBB01D0383968EF4"
+    },
+    "studies/p1_s1_input_information/heldout_policy_risk_claim_audit.py": {
+      "bytes": 14951,
+      "sha256": "CED4CC57E4A7789C00DD1C08EB2E900AA39CB233AAC101E02C6EBF8D1B285AF4"
+    },
+    "studies/p1_s1_input_information/heldout_policy_risk_pilot.py": {
+      "bytes": 23989,
+      "sha256": "EADD4752F6472E3D22C6DDCE172B3407E89439CE905CA316E732C7C6A1621C44"
+    },
+    "studies/p1_s1_input_information/heldout_precision_analysis.py": {
+      "bytes": 7770,
+      "sha256": "4C66D3D1307BFFBC9159B20ABD83F968720AEE8F590646A80D58600329CDC338"
+    },
+    "studies/p1_s1_input_information/heldout_precision_design.py": {
+      "bytes": 6763,
+      "sha256": "F999EEC4FC9D05CA5D33B442758C9AA842CDED94354119A775150533EF2B0FE2"
+    },
+    "studies/p1_s1_input_information/heldout_precision_primary_audit.py": {
+      "bytes": 10379,
+      "sha256": "866108D7B6318D24CE915043CC217F606A07FA7B041DC79E746ABC51A7971B3C"
+    },
+    "studies/p1_s1_input_information/heldout_shape_claim_audit.py": {
+      "bytes": 7864,
+      "sha256": "7B271E0C7957CD3BBD5372EE80990DC1B45D6DE070BB3A394EF068E445531A86"
+    },
+    "studies/p1_s1_input_information/heldout_shape_probe.py": {
+      "bytes": 16735,
+      "sha256": "6FA01AE4500627F7AB9780772EC55241BC21AEF8322BE72E7CAA89FEE466BEB3"
+    },
+    "studies/p1_s1_input_information/policy_risk_pilot.py": {
+      "bytes": 31229,
+      "sha256": "C0CC9B213E85749508E6F57FD0A47B3722E441CBFB8A47A738D46116F685F99D"
+    },
+    "studies/p1_s1_input_information/selector_calibration.py": {
+      "bytes": 13454,
+      "sha256": "9A0CCD64FB50F996685597D7FE29641BFAADC870FFFB03A10044F9F50FD76333"
+    },
+    "studies/p1_s1_input_information/selector_claim_audit.py": {
+      "bytes": 8584,
+      "sha256": "8617BC7B6A8A9D8CC212EA286267B9884C77C4FAE23E89DCBBE7E31C64444FEF"
+    },
+    "tests/test_estimation.py": {
+      "bytes": 5552,
+      "sha256": "C9982C84987B7A06DF2E124CFEA2E520E36285E01CDC7BDE6E3988BB356C92C2"
+    },
+    "tests/test_flexible_input.py": {
+      "bytes": 7239,
+      "sha256": "A36D1BE8F56F254A1D714D14804362D43D84F6F108214B9E42B9E57469992B80"
+    },
+    "tests/test_identifiability.py": {
+      "bytes": 1391,
+      "sha256": "29834D26DAF1F377CFCDA82C61F7A1105CEE3C49D448F5D5E327EBE3A142C340"
+    },
+    "tests/test_input_estimation.py": {
+      "bytes": 6720,
+      "sha256": "BE8A6299932D26663AAF52F1407FD48FDC5E22D8AB633E2CE9CC691A8372DD33"
+    },
+    "tests/test_model.py": {
+      "bytes": 2031,
+      "sha256": "37B5A06B4AD5A366BDAF081F8FB61D0E3B31C1685661EB717BAACCD1D24B30D4"
+    },
+    "tests/test_policy_risk_pilot.py": {
+      "bytes": 2492,
+      "sha256": "1E77B430767B86BECB5B013DC518E169EFEB09F1003A88D013FAE807923106D0"
+    },
+    "tests/test_selector.py": {
+      "bytes": 1480,
+      "sha256": "4F8B6B021C0598D482892AD12381422444A111CD6641C72E77DCFD8172E53A58"
+    },
+    "tests/test_structural.py": {
+      "bytes": 1923,
+      "sha256": "097BBD79B8E51A7D5CFB94069179AFB2BDD3F1BE06842711C9D1642B5BF9635C"
+    },
+    "tests/test_synthetic.py": {
+      "bytes": 7003,
+      "sha256": "AD67463CB83EB3BB7B938B677382019F6B32ABCE1AA3DB76BA25E2D2F5063E51"
+    }
+  },
+  "generated_at": "2026-08-25",
+  "licenses": {
+    "code_and_configurations": "MIT",
+    "manuscript_documentation_figures_tables_and_results": "CC-BY-4.0"
+  },
+  "reproduction_commands": {
+    "analyze_frozen_primary_claims": "python studies/p1_s1_input_information/heldout_precision_analysis.py",
+    "audit_frozen_primary_claims": "python studies/p1_s1_input_information/heldout_precision_primary_audit.py",
+    "audit_heldout_input_shapes": "python studies/p1_s1_input_information/heldout_shape_claim_audit.py",
+    "audit_input_selector": "python studies/p1_s1_input_information/selector_claim_audit.py",
+    "audit_planning_pilot": "python studies/p1_s1_input_information/heldout_policy_risk_claim_audit.py",
+    "audit_precision_records": "python studies/p1_s1_input_information/heldout_policy_risk_claim_audit.py --config studies/p1_s1_input_information/config/heldout_precision.toml --result results/p1_s1_heldout_precision.json --output results/p1_s1_heldout_precision_claim_audit.json",
+    "build_release_manifest": "python studies/p1_s1_input_information/build_release_manifest.py",
+    "calibrate_input_selector": "python studies/p1_s1_input_information/selector_calibration.py",
+    "combine_precision_shards": "python studies/p1_s1_input_information/combine_heldout_policy_risk_shards.py results/p1_s1_heldout_precision_shard_0.json results/p1_s1_heldout_precision_shard_1.json results/p1_s1_heldout_precision_shard_2.json results/p1_s1_heldout_precision_shard_3.json results/p1_s1_heldout_precision_shard_4.json results/p1_s1_heldout_precision_shard_5.json results/p1_s1_heldout_precision_shard_6.json results/p1_s1_heldout_precision_shard_7.json results/p1_s1_heldout_precision_shard_8.json results/p1_s1_heldout_precision_shard_9.json results/p1_s1_heldout_precision_shard_10.json results/p1_s1_heldout_precision_shard_11.json --config studies/p1_s1_input_information/config/heldout_precision.toml --output results/p1_s1_heldout_precision.json",
+    "generate_figures": "python studies/p1_s1_input_information/generate_manuscript_figures.py",
+    "generate_precision_design": "python studies/p1_s1_input_information/heldout_precision_design.py",
+    "generate_precision_shard_template": "python studies/p1_s1_input_information/heldout_policy_risk_pilot.py --config studies/p1_s1_input_information/config/heldout_precision.toml --shard-count 12 --shard-index <0-11> --output results/p1_s1_heldout_precision_shard_<index>.json",
+    "generate_tables_and_secondary_audit": "python studies/p1_s1_input_information/generate_manuscript_tables.py",
+    "map_heldout_input_shapes": "python studies/p1_s1_input_information/heldout_shape_probe.py",
+    "run_planning_pilot": "python studies/p1_s1_input_information/heldout_policy_risk_pilot.py",
+    "run_tests": "python -m pytest"
+  },
+  "scientific_claim": "A calibrated upstream insulin-input adequacy diagnostic is informative but insufficient as a task-agnostic estimator-selection policy.",
+  "status": "public_release_candidate",
+  "study_id": "P1-S1",
+  "version": "0.1.0"
+}

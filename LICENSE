@@ -1,0 +1,15 @@
+# Licensing
+
+This repository is distributed under two licenses:
+
+1. Software source code, tests, and machine-readable configuration files are licensed under the
+   MIT License. See `LICENSES/MIT.txt`.
+2. The manuscript, supplementary text, figures, tables, documentation, and deposited result data
+   are licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0). See
+   `LICENSES/CC-BY-4.0.txt`.
+
+Unless a file states otherwise, files under `src/`, `studies/`, and `tests/`, together with
+`pyproject.toml`, use MIT. Files under `manuscript/` and `results/`, together with Markdown
+documentation, use CC BY 4.0.
+
+Copyright (c) 2026 Alex Liu.

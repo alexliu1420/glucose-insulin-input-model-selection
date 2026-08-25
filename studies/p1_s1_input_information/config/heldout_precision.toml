@@ -1,0 +1,44 @@
+[study]
+id = "P1-S1-HELDOUT-PRECISION"
+scientific_status = "fresh-seed within-family precision study; pilot-informed and not new-family validation"
+source_flexible_configuration_sha256 = "B59951A43C8F73047ACD1FEDE56C252E1CD93BEB52FB6020A9239F3FCCF8F2E6"
+heldout_boundary_configuration_sha256 = "6C9A5361C128CD84BBD8E401F04F29C3F6025518B749F0711FE5C79AA010864C"
+heldout_boundary_result_sha256 = "BC3A1E19963E285D1DE6C046BC1CB5E8E71776F94740DCB3E93997FB4698D732"
+heldout_policy_risk_pilot_sha256 = "FC738DD288C490B586A0FC179A58414371D2E344CBC8A3F9241311165895A6B5"
+precision_design_sha256 = "A0A0E2E0247B8EB73555F2EF2978E817FAB1AA3C24710F151B8DE0F16A4EE4F1"
+
+[experiment]
+replicates = 96
+seed_start = 17000
+reuse_random_draws_across_cells = true
+cells = [
+  { family = "log_gaussian_unimodal", severity = 0.0, insulin_error_scale = 0.05 },
+  { family = "log_gaussian_unimodal", severity = 0.6, insulin_error_scale = 0.05 },
+  { family = "log_gaussian_unimodal", severity = 1.0, insulin_error_scale = 0.05 },
+  { family = "log_gaussian_unimodal", severity = 0.0, insulin_error_scale = 0.15 },
+  { family = "log_gaussian_unimodal", severity = 1.0, insulin_error_scale = 0.15 },
+  { family = "delayed_two_log_gaussian", severity = 0.0, insulin_error_scale = 0.05 },
+  { family = "delayed_two_log_gaussian", severity = 1.0, insulin_error_scale = 0.05 },
+  { family = "delayed_two_log_gaussian", severity = 0.0, insulin_error_scale = 0.15 },
+  { family = "delayed_two_log_gaussian", severity = 1.0, insulin_error_scale = 0.15 },
+]
+
+[loss]
+parameter = "squared_log_error"
+component_composite = ["SG", "p2", "p3"]
+derived = "SI"
+challenge = "mean_squared_latent_trajectory_error"
+primary_policies = ["plugin_linear", "rigid_joint", "flexible_joint", "selected_joint"]
+
+[analysis]
+confidence = 0.95
+paired_bootstrap_replicates = 10000
+paired_bootstrap_seed = 20260823
+primary_familywise_alpha = 0.05
+primary_multiplicity_method = "Holm adjustment of two-sided paired t tests"
+transition_cell_weighting = "cell-specific only; no population interpretation"
+multiple_testing = "six frozen primary contrasts; all other contrasts descriptive secondary"
+
+[numerical_gates]
+min_group_fit_success_fraction = 0.95
+max_exact_input_relative_l2_error = 0.05

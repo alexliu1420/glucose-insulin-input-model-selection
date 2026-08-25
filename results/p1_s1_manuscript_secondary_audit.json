@@ -1,0 +1,154 @@
+{
+  "mean_median_best_policy_disagreement": {
+    "changed": 10,
+    "details": [
+      {
+        "cell": "Rigid truth, 5%",
+        "mean_best": "flexible_joint",
+        "median_best": "selected_joint",
+        "outcome": "component_composite"
+      },
+      {
+        "cell": "Rigid truth, 5%",
+        "mean_best": "flexible_joint",
+        "median_best": "rigid_joint",
+        "outcome": "SI"
+      },
+      {
+        "cell": "Rigid truth, 5%",
+        "mean_best": "flexible_joint",
+        "median_best": "rigid_joint",
+        "outcome": "challenge_mse"
+      },
+      {
+        "cell": "Unimodal transition, 5%",
+        "mean_best": "flexible_joint",
+        "median_best": "plugin_linear",
+        "outcome": "component_composite"
+      },
+      {
+        "cell": "Unimodal endpoint, 5%",
+        "mean_best": "flexible_joint",
+        "median_best": "selected_joint",
+        "outcome": "SI"
+      },
+      {
+        "cell": "Rigid truth, 15%",
+        "mean_best": "selected_joint",
+        "median_best": "rigid_joint",
+        "outcome": "component_composite"
+      },
+      {
+        "cell": "Rigid truth, 15%",
+        "mean_best": "rigid_joint",
+        "median_best": "flexible_joint",
+        "outcome": "SI"
+      },
+      {
+        "cell": "Rigid truth, 15%",
+        "mean_best": "rigid_joint",
+        "median_best": "plugin_linear",
+        "outcome": "challenge_mse"
+      },
+      {
+        "cell": "Unimodal endpoint, 15%",
+        "mean_best": "flexible_joint",
+        "median_best": "plugin_linear",
+        "outcome": "component_composite"
+      },
+      {
+        "cell": "Unimodal endpoint, 15%",
+        "mean_best": "flexible_joint",
+        "median_best": "plugin_linear",
+        "outcome": "challenge_mse"
+      }
+    ],
+    "total_cell_outcome_combinations": 21
+  },
+  "p1_influence": {
+    "largest_difference": 0.5607917465874617,
+    "largest_difference_seed": 17091,
+    "largest_share_of_signed_sum": 0.51958894103475,
+    "leave_largest_out_mean": 0.005457969510738916,
+    "mean": 0.01124269635528811,
+    "median": 0.0051332386399295,
+    "negative": 10,
+    "positive": 64,
+    "post_hoc_two_sided_exact_sign_p": 8.957423581215867e-11,
+    "zero": 22
+  },
+  "precision_result_sha256": "511339E0EEAD910B1BB01CE2D9D925E03C581D0EEF0EC877A1523018E076863E",
+  "precision_selection": {
+    "delayed_high_noise_endpoint": {
+      "flexible_count": 75,
+      "fraction": 0.78125,
+      "replicates": 96,
+      "wilson_95": [
+        0.688620932638833,
+        0.8522365491912246
+      ]
+    },
+    "unimodal_high_noise_endpoint": {
+      "flexible_count": 2,
+      "fraction": 0.020833333333333332,
+      "replicates": 96,
+      "wilson_95": [
+        0.005731969852430421,
+        0.07280713517784211
+      ]
+    }
+  },
+  "primary_result_sha256": "B3CD574FD7435C356BD367F6B8A11DD03FB408AD3F438ECF7729E8A8DE4FF0C2",
+  "primary_sign_counts": {
+    "P1": {
+      "median_difference": 0.0051332386399295,
+      "negative": 10,
+      "nonzero_mean_difference": 0.014585119596049438,
+      "positive": 64,
+      "zero": 22
+    },
+    "P2": {
+      "median_difference": -0.026255014576881845,
+      "negative": 90,
+      "nonzero_mean_difference": -0.03689743181183234,
+      "positive": 6,
+      "zero": 0
+    },
+    "P3": {
+      "median_difference": -1.981158826813125,
+      "negative": 85,
+      "nonzero_mean_difference": -2.137683599355139,
+      "positive": 11,
+      "zero": 0
+    },
+    "P4": {
+      "median_difference": 0.025353615740556154,
+      "negative": 19,
+      "nonzero_mean_difference": 0.040851415394419305,
+      "positive": 77,
+      "zero": 0
+    },
+    "P5": {
+      "median_difference": -1.164488364033632,
+      "negative": 74,
+      "nonzero_mean_difference": -0.9433062447111582,
+      "positive": 22,
+      "zero": 0
+    },
+    "P6": {
+      "median_difference": -0.617933877860033,
+      "negative": 52,
+      "nonzero_mean_difference": -2.3026430573061303,
+      "positive": 23,
+      "zero": 21
+    }
+  },
+  "rigid_truth_5_percent_component_influence": {
+    "maximum": 0.389280038955766,
+    "maximum_seed": 17091,
+    "mean": 0.007458560392607866,
+    "median": 0.0014183399231172972
+  },
+  "scientific_status": "post-result descriptive audit; not a frozen primary analysis",
+  "study_id": "P1-S1-MANUSCRIPT-SECONDARY-AUDIT"
+}

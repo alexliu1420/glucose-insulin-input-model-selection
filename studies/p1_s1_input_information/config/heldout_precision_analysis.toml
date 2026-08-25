@@ -1,0 +1,72 @@
+[study]
+id = "P1-S1-HELDOUT-PRECISION-PRIMARY-ANALYSIS"
+fit_configuration_sha256 = "9170F33720D5EF6795E4C9C174F2FA1082DCC9828BFEA49288C92DDB4156FD15"
+
+[analysis]
+confidence = 0.95
+paired_bootstrap_replicates = 10000
+paired_bootstrap_seed = 20260823
+sign_flip_replicates = 100000
+sign_flip_seed = 20260824
+familywise_alpha = 0.05
+multiplicity = "Holm adjustment of two-sided paired t tests"
+
+[[primary]]
+id = "P1"
+family = "log_gaussian_unimodal"
+severity = 0.6
+insulin_error_scale = 0.05
+first_policy = "selected_joint"
+second_policy = "flexible_joint"
+outcome = "component_composite"
+expected_direction = "greater_than_zero"
+
+[[primary]]
+id = "P2"
+family = "log_gaussian_unimodal"
+severity = 1.0
+insulin_error_scale = 0.05
+first_policy = "flexible_joint"
+second_policy = "rigid_joint"
+outcome = "component_composite"
+expected_direction = "less_than_zero"
+
+[[primary]]
+id = "P3"
+family = "delayed_two_log_gaussian"
+severity = 1.0
+insulin_error_scale = 0.05
+first_policy = "flexible_joint"
+second_policy = "rigid_joint"
+outcome = "challenge_mse"
+expected_direction = "less_than_zero"
+
+[[primary]]
+id = "P4"
+family = "log_gaussian_unimodal"
+severity = 1.0
+insulin_error_scale = 0.15
+first_policy = "rigid_joint"
+second_policy = "plugin_linear"
+outcome = "component_composite"
+expected_direction = "greater_than_zero"
+
+[[primary]]
+id = "P5"
+family = "log_gaussian_unimodal"
+severity = 1.0
+insulin_error_scale = 0.15
+first_policy = "flexible_joint"
+second_policy = "rigid_joint"
+outcome = "challenge_mse"
+expected_direction = "greater_than_zero"
+
+[[primary]]
+id = "P6"
+family = "delayed_two_log_gaussian"
+severity = 1.0
+insulin_error_scale = 0.15
+first_policy = "selected_joint"
+second_policy = "rigid_joint"
+outcome = "challenge_mse"
+expected_direction = "less_than_zero"

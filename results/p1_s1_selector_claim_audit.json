@@ -1,0 +1,227 @@
+{
+  "all_checks_passed": true,
+  "calibration_configuration_sha256": "336DB371D66B5F29ECFC205349629BC565C3E15121FC46E4602FC4992A06A85F",
+  "calibration_result_sha256": "5DA6B8A0193A5C8624ACDD624A5CAFB9C22A07D281EF021469F0184AD32C8453",
+  "checks": {
+    "configuration_hash": true,
+    "decisions_recomputed": true,
+    "degrees_of_freedom": true,
+    "p_values_recomputed": true,
+    "record_count": true,
+    "source_hash": true,
+    "statistic_equals_twice_cost": true,
+    "stored_best_is_minimum_start_cost": true,
+    "stratified_fit_replay": true,
+    "summary_correct_biexponential|noise=0.050": true,
+    "summary_correct_biexponential|noise=0.150": true,
+    "summary_matched_biphasic|noise=0.050": true,
+    "summary_matched_biphasic|noise=0.150": true,
+    "summary_matched_gamma|noise=0.050": true,
+    "summary_matched_gamma|noise=0.150": true,
+    "unique_record_keys": true
+  },
+  "reconstructed_groups": {
+    "correct_biexponential|noise=0.050": {
+      "flexible_count": 22,
+      "flexible_fraction": 0.011,
+      "replicates": 2000,
+      "wilson_interval": [
+        0.007275425411318251,
+        0.016599446829747115
+      ]
+    },
+    "correct_biexponential|noise=0.150": {
+      "flexible_count": 21,
+      "flexible_fraction": 0.0105,
+      "replicates": 2000,
+      "wilson_interval": [
+        0.006877887380873443,
+        0.015998901907473176
+      ]
+    },
+    "matched_biphasic|noise=0.050": {
+      "flexible_count": 2000,
+      "flexible_fraction": 1.0,
+      "replicates": 2000,
+      "wilson_interval": [
+        0.9980829527187469,
+        0.9999999999999998
+      ]
+    },
+    "matched_biphasic|noise=0.150": {
+      "flexible_count": 1981,
+      "flexible_fraction": 0.9905,
+      "replicates": 2000,
+      "wilson_interval": [
+        0.9852096168457007,
+        0.9939097597713902
+      ]
+    },
+    "matched_gamma|noise=0.050": {
+      "flexible_count": 47,
+      "flexible_fraction": 0.0235,
+      "replicates": 2000,
+      "wilson_interval": [
+        0.017718224361690932,
+        0.031108721697343113
+      ]
+    },
+    "matched_gamma|noise=0.150": {
+      "flexible_count": 33,
+      "flexible_fraction": 0.0165,
+      "replicates": 2000,
+      "wilson_interval": [
+        0.01177282360725337,
+        0.023080961113718216
+      ]
+    }
+  },
+  "scientific_status": "independent post-result claim reconstruction",
+  "source_configuration_sha256": "B59951A43C8F73047ACD1FEDE56C252E1CD93BEB52FB6020A9239F3FCCF8F2E6",
+  "stratified_replay": [
+    {
+      "fit_matches": true,
+      "generator": "correct_biexponential",
+      "insulin_error_scale": 0.05,
+      "seed": 8000
+    },
+    {
+      "fit_matches": true,
+      "generator": "correct_biexponential",
+      "insulin_error_scale": 0.15,
+      "seed": 8000
+    },
+    {
+      "fit_matches": true,
+      "generator": "matched_gamma",
+      "insulin_error_scale": 0.05,
+      "seed": 8000
+    },
+    {
+      "fit_matches": true,
+      "generator": "matched_gamma",
+      "insulin_error_scale": 0.15,
+      "seed": 8000
+    },
+    {
+      "fit_matches": true,
+      "generator": "matched_biphasic",
+      "insulin_error_scale": 0.05,
+      "seed": 8000
+    },
+    {
+      "fit_matches": true,
+      "generator": "matched_biphasic",
+      "insulin_error_scale": 0.15,
+      "seed": 8000
+    },
+    {
+      "fit_matches": true,
+      "generator": "correct_biexponential",
+      "insulin_error_scale": 0.05,
+      "seed": 8079
+    },
+    {
+      "fit_matches": true,
+      "generator": "correct_biexponential",
+      "insulin_error_scale": 0.15,
+      "seed": 8079
+    },
+    {
+      "fit_matches": true,
+      "generator": "matched_gamma",
+      "insulin_error_scale": 0.05,
+      "seed": 8079
+    },
+    {
+      "fit_matches": true,
+      "generator": "matched_gamma",
+      "insulin_error_scale": 0.15,
+      "seed": 8079
+    },
+    {
+      "fit_matches": true,
+      "generator": "matched_biphasic",
+      "insulin_error_scale": 0.05,
+      "seed": 8079
+    },
+    {
+      "fit_matches": true,
+      "generator": "matched_biphasic",
+      "insulin_error_scale": 0.15,
+      "seed": 8079
+    },
+    {
+      "fit_matches": true,
+      "generator": "correct_biexponential",
+      "insulin_error_scale": 0.05,
+      "seed": 9418
+    },
+    {
+      "fit_matches": true,
+      "generator": "correct_biexponential",
+      "insulin_error_scale": 0.15,
+      "seed": 9418
+    },
+    {
+      "fit_matches": true,
+      "generator": "matched_gamma",
+      "insulin_error_scale": 0.05,
+      "seed": 9418
+    },
+    {
+      "fit_matches": true,
+      "generator": "matched_gamma",
+      "insulin_error_scale": 0.15,
+      "seed": 9418
+    },
+    {
+      "fit_matches": true,
+      "generator": "matched_biphasic",
+      "insulin_error_scale": 0.05,
+      "seed": 9418
+    },
+    {
+      "fit_matches": true,
+      "generator": "matched_biphasic",
+      "insulin_error_scale": 0.15,
+      "seed": 9418
+    },
+    {
+      "fit_matches": true,
+      "generator": "correct_biexponential",
+      "insulin_error_scale": 0.05,
+      "seed": 9999
+    },
+    {
+      "fit_matches": true,
+      "generator": "correct_biexponential",
+      "insulin_error_scale": 0.15,
+      "seed": 9999
+    },
+    {
+      "fit_matches": true,
+      "generator": "matched_gamma",
+      "insulin_error_scale": 0.05,
+      "seed": 9999
+    },
+    {
+      "fit_matches": true,
+      "generator": "matched_gamma",
+      "insulin_error_scale": 0.15,
+      "seed": 9999
+    },
+    {
+      "fit_matches": true,
+      "generator": "matched_biphasic",
+      "insulin_error_scale": 0.05,
+      "seed": 9999
+    },
+    {
+      "fit_matches": true,
+      "generator": "matched_biphasic",
+      "insulin_error_scale": 0.15,
+      "seed": 9999
+    }
+  ]
+}
